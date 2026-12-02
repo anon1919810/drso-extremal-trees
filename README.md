@@ -6,6 +6,8 @@ Wang and Jahanbani conjectured in §6 that a balanced spider maximizes this rati
 
 ## Results and reproduction
 
+The [large-order asymptotic proof and review notes (Chinese)](asymptotics.zh.md) give a leading equivalent for the optimum and the maximum degree of every asymptotically optimal tree. For DRSO the decay exponent is $(3-\sqrt{5})/2$ and the leading coefficient is approximately 0.2316758449. The argument covers continuous degree-ratio costs with a positive minimum at 1 and a power-law tail. The note includes a separately solvable branch-cost example and a dated comparison with prior work. It is a research draft.
+
 - [An elementary counterexample and an infinite family](counterexample.md) give analytic proofs that do not require running the code.
 - [Proof of the degree-sequence reduction and certificate method (Chinese)](proof.zh.md). The degree sequence of each winner can be found by a terminating exact comparison procedure. An explicit formula for the winning sequence as a function of $n$ remains open.
 - [Certificate table](certified_trees.csv) for every order from 3 to 125, plus 256 and 512. Each row records its unique winning degree sequence and a rational cutoff that strictly separates it from every other greedy tree. Uniqueness among all trees then follows from the fixed-degree-sequence theorem.
